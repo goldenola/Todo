@@ -12,8 +12,8 @@
     width: 30px;
 }
 
-body{
-    background-image: linear-gradient( 120deg, #f8c41b, #f57940);
+body {
+    background-image: linear-gradient(120deg, #FD0987, #f57940);
     color: white;
     font-family: "poppings", sans-serif;
     min-height: 100vh;
@@ -23,28 +23,30 @@ header {
     font-size: 1.3rem;
 }
 
-header, form {
+header,
+form {
     min-height: 20vh;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-form input, form button{
+form input,
+form button {
     padding: 0.5rem;
     font-size: 2rem;
     border: none;
     background: white;
 }
 
-form button{
+form button {
     color: white;
     background: #f8c41b;
     cursor: pointer;
-    transition:all 0.3s ease;
+    transition: all 0.3s ease;
 }
 
-form button:hover{
+form button:hover {
     color: #f8c41b;
     background: whitesmoke;
 }
@@ -60,7 +62,7 @@ form button:hover{
     list-style: none;
 }
 
-.todo{
+.todo {
     margin: 0.5rem;
     background: white;
     color: black;
@@ -71,11 +73,12 @@ form button:hover{
     transition: all 0.5s ease;
 }
 
-.todo li{
+.todo li {
     flex: 1;
 }
 
-.trash-btn, .complete-btn {
+.trash-btn,
+.complete-btn {
     background: #ff6347;
     color: white;
     border: none;
@@ -84,7 +87,7 @@ form button:hover{
     font-size: 1.2rem;
 }
 
-.complete-btn{
+.complete-btn {
     background: rgb(49, 187, 49);
 }
 
@@ -93,16 +96,17 @@ form button:hover{
     width: 400px;
 }
 
-.fa-trash, .fa-check{
+.fa-trash,
+.fa-check {
     pointer-events: none;
 }
 
-.completed{
+.completed {
     text-decoration: line-through;
     opacity: 0.5;
 }
 
-.fall{
+.fall {
     transform: translateY(8rem) rotateZ(20deg);
     opacity: 0;
 }
@@ -128,7 +132,7 @@ select {
     padding: 0.6rem;
 }
 
-.select::after{
+.select::after {
     content: "\25BC";
     position: absolute;
     background: #ff6f47;
@@ -139,7 +143,7 @@ select {
     transition: all 0.3s ease;
 }
 
-.select:hover::after{
+.select:hover::after {
     background: white;
-    color:#ff6f47
+    color: #ff6f47
 }
